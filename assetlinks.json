@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.shamanbst_ops.twa",
-        "sha256_cert_fingerprints": ["BE:8E:09:40:B6:AC:38:60:08:B7:48:A1:0A:47:68:16:DE:FC:CB:0F:DE:47:FC:FC:40:0C:97:28:A6:A6:85:8A"]
-      }
-    }]
